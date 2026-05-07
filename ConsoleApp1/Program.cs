@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            int a = 4;
+            Console.WriteLine($"2+2 = {a}");
         }
     }
 }
